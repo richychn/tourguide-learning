@@ -8,5 +8,44 @@ wheels/
 
 # Virtual environments
 *.venv*
+venv/
+.venv/
+env/
+.env/
 
+# Environment files
 *.env*
+.env
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# dspy cache files
+.dspy_cache/
+**/.dspy_cache/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
